@@ -1,5 +1,56 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Arrow Alloy | Arrow Alloy</title>
-<style>*{box-sizing:border-box}body{margin:0;background:#121326;color:#eff0fb;font:1rem/1.65 system-ui,sans-serif}header,main,footer{max-width:46rem;margin:auto;padding:1.5rem}header{display:flex;flex-wrap:wrap;gap:1.25rem;border-bottom:1px solid #383e63}main{padding-block:2rem 3rem}h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.1;margin:.35em 0}h2{font-size:1.2rem;margin:1.6em 0 .3em}p,li{color:#d7daf1}a{color:#91f0dc;text-underline-offset:.24em;overflow-wrap:anywhere}a:focus-visible{outline:2px solid #91f0dc;outline-offset:4px}.lead{font-size:1.15rem}footer{border-top:1px solid #383e63;color:#d7daf1}</style>
-<header><a href="./"><strong>Arrow Alloy</strong></a><nav aria-label="Main"><a href="./privacy/">Privacy</a> · <a href="./support/">Support</a></nav></header>
-<main><h1>Arrow Alloy</h1><p class="lead">Turn the cube. Free the arrows.</p><p>Rotate a glowing metal cube and find the right order to clear its arrows. Arrow Alloy is an offline 3D puzzle game.</p><p><a href="support/">Get help</a> · <a href="privacy/">Read our privacy policy</a></p></main><footer>Arrow Alloy · Abhishek Kurmi</footer></html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arrow Alloy: 3D Cube Puzzle | Play the First Five Levels</title>
+<meta name="description" content="Play the first five levels of Arrow Alloy, a 3D arrow puzzle. Rotate the cube, find a clear route, and slide its arrows free.">
+<link rel="canonical" href="https://abhishek6353.github.io/arrow-alloy/"><meta property="og:url" content="https://abhishek6353.github.io/arrow-alloy/"><meta property="og:type" content="website"><meta property="og:title" content="Arrow Alloy: 3D Cube Puzzle"><meta property="og:description" content="Play the first five puzzles free in your browser. Rotate the cube and find a clear path for each arrow."><meta property="og:image" content="https://abhishek6353.github.io/arrow-alloy/assets/cube.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#12171b">
+<link rel="icon" href="./assets/icon.jpg"><link rel="stylesheet" href="./style.css">
+<script defer src="./game.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#play">Skip to the puzzle</a>
+<header class="mast wrap">
+  <a class="brand" href="#top"><img src="./assets/icon.jpg" alt="" width="34" height="34"> ARROW ALLOY</a>
+  <nav aria-label="Main navigation"><a href="#play">Play</a><a href="#rules">How to play</a><a class="nav-store" href="https://apps.apple.com/app/id6845444191">App Store</a></nav>
+</header>
+<main>
+<section class="hero wrap" aria-labelledby="headline">
+  <div class="intro">
+    <p class="eyebrow"><span></span> THE 3D ARROW PUZZLE</p>
+    <h1 id="headline">Find the<br>way <em>out.</em></h1>
+    <p class="lede">A cube full of arrows. Every arrow wants out, but some are in each other’s way. Turn the cube and find the move that makes room.</p>
+    <div class="actions"><a class="cta" id="try" href="#play">Play the first 5 levels</a><a class="quiet" href="https://apps.apple.com/app/id6845444191">Get it on iPhone</a></div>
+  </div>
+  <section id="play" class="play" aria-labelledby="play-title">
+    <header class="playhead"><div><p class="eyebrow">PLAY IN YOUR BROWSER</p><h2 id="play-title">The first five levels</h2></div><span class="edition">LEVELS 1–5</span></header>
+    <div class="game-window" id="game-window">
+      <div class="game-cover">
+        <img src="./assets/cube.jpg" alt="" width="460" height="460" fetchpriority="high">
+        <a href="./play/clean-clear-hints/" class="cta" id="launch" aria-controls="game-window">Start playing</a>
+      </div>
+    </div>
+    <div class="embed-foot"><p>Drag to rotate. Tap to send an arrow.</p><a href="./play/clean-clear-hints/" target="_blank" rel="noopener">Open in a new tab</a></div>
+  </section>
+</section>
+<section class="rules wrap" id="rules">
+  <div class="sectionhead"><p class="eyebrow">HOW TO PLAY</p><h2>Think around<br>the corner.</h2></div>
+  <ol class="rulelist">
+    <li><span class="rule-symbol" aria-hidden="true">◇</span><div><h3>Turn the cube</h3><p>What looks crowded from one side can look completely different from another.</p></div></li>
+    <li><span class="rule-symbol" aria-hidden="true">⇢</span><div><h3>Read the arrow</h3><p>Tap an arrow to send it in the direction it points. If another arrow is in the way, clear that one first.</p></div></li>
+    <li><span class="rule-symbol" aria-hidden="true">□</span><div><h3>Clear every face</h3><p>One good move opens up the next. Keep looking for a way out until the cube is empty.</p></div></li>
+  </ol>
+</section>
+<section class="gallery wrap" id="full-game">
+  <header class="gallery-head"><div><p class="eyebrow">INSIDE THE IPHONE GAME</p><h2>More than<br>meets one face.</h2></div><p>Play the opening five puzzles here. In the iPhone game, keep going as the cubes grow denser and the routes get trickier.</p></header>
+  <div class="shots">
+    <figure><img src="./assets/level-48.jpg" loading="lazy" alt="Arrow Alloy Level 48: arrows on a dark metal cube" width="797" height="1732"><figcaption>Level 48</figcaption></figure>
+    <figure><img src="./assets/level-80.jpg" loading="lazy" alt="Arrow Alloy Level 80: a denser three-dimensional cube puzzle" width="797" height="1732"><figcaption>Level 80</figcaption></figure>
+    <figure><img src="./assets/level-140.jpg" loading="lazy" alt="Arrow Alloy Level 140: an intricate cube puzzle with glowing arrows" width="797" height="1732"><figcaption>Level 140</figcaption></figure>
+  </div>
+</section>
+<section class="outro wrap"><div><p class="eyebrow">THE FULL GAME</p><h2>Take the cube with you.</h2></div><a class="cta" href="https://apps.apple.com/app/id6845444191">Download on the App Store</a></section>
+</main>
+<footer class="wrap"><a class="brand" href="#top"><img src="./assets/icon.jpg" alt="" width="30" height="30"> ARROW ALLOY</a><div><a href="https://abhishek6353.github.io/arrow-alloy/privacy/">Privacy</a><a href="https://abhishek6353.github.io/arrow-alloy/support/">Support</a></div></footer>
+</body>
+</html>
